@@ -48,14 +48,14 @@ let typingRunId = 0;
 
 // ===== ISI SURAT SCENE 3 =====
 const FINAL_LETTER_CONTENT = {
-  salutation: "Happy New Year, My Favorite Person!",
+  salutation: "Happy New Year, My Sweet Friend¡!",
   para1:
-    "Terima kasih sudah hadir dan menemani perjalanan sepanjang tahun 2026 ini. Setiap langkah, cerita sederhana, dan tawa yang terbagi membuat tahun ini terasa jauh lebih hangat dan berarti.",
+    "to my favorite friend ever, happy new year, everyone! another year has passed, and honestly, i’m so grateful that i got to spend so many moments with you guys. thank you for all the laughter, random conversations, stupid jokes, unexpected memories, and even the little chaos we somehow always create together.",
   para2:
-    "Dari momen pertama yang manis sampai hari-hari paling spontan dan tak terduga, semua kenangan kecil itu selalu punya tempat istimewa. Terima kasih untuk hal-hal kecil, perhatian tulus, dan kesabaran yang selalu bikin nyaman.",
+    "i hope this new year brings each of you endless happiness, beautiful opportunities, and everything you’ve been wishing for. i hope we all get to grow into better versions of ourselves, achieve our dreams, and find more reasons to smile. we might not always have the best days, and things might get busy as life goes on, but i hope we never become strangers. let’s keep making memories, supporting each other, and being the same silly people we’ve always been.",
   para3:
-    "Untuk tahun 2027, semoga selalu dipenuhi kesehatan, kebahagiaan, hal-hal baik, dan mimpi yang satu per satu terwujud. Mari kita buka lembaran baru ini dengan senyum dan cerita yang lebih indah lagi.",
-  signature: "Always yours",
+    "thank you for being part of my year and making ordinary days feel a little more special. here’s to another year of friendship, more inside jokes, more unforgettable moments, and more stories to tell. happy new year, my favorite circle. let’s make this year a good one. i love you guys! ♡",
+  signature: "Sabriena, ur bestie!",
 };
 
 // ===== BACKGROUND MUSIC: FADE IN & FADE OUT =====
